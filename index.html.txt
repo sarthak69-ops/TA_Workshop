@@ -1,0 +1,10 @@
+<html>
+<head>
+<title>
+DevOps Workshop
+</title>
+</head>
+<body>
+<h1>Hello WORLD!</h1>
+</body>
+</html>
